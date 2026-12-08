@@ -1,0 +1,1 @@
+Follow AGENTS.md and SECURITY.md. Keep experiments paired and reproducible. Test failure handling and avoid unsupported efficiency claims.
