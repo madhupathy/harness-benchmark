@@ -13,3 +13,6 @@ harness-runtime-benchmark --output runtime-runs.jsonl
 harness-agent runtime-runs.jsonl --baseline structured --candidate batched --action heatmap
 ```
 Runs a real reference execution loop, package bindings, context budgeting, policy checks, local checkpoint writes and independent sum verification. The model policy and tasks are scripted; no LLM or Bash runs, no token or cost savings claim. Timing depends on machine and filesystem. The 12 fixtures x 3 repetitions x 2 variants yield 72 run records. Tests assume local sibling runtime and profiler.
+
+## HarnessBench public preview
+Six versioned synthetic enterprise tasks with fixture environments, artifact contracts and deterministic criteria. See docs/public-benchmark.md. Run `python -m harness_benchmark.public_suite --manifest` for the portable manifest. This is a public development suite, not a hidden holdout or real-model leaderboard.
